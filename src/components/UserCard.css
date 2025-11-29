@@ -88,7 +88,7 @@
 /* ML Controls */
 .ml-controls {
     padding: 16px 20px;
-    background: #f0f9ff;
+    background: rgba(148, 149, 149, 0.87);
     border-bottom: 1px solid #e0f2fe;
 }
 
@@ -96,7 +96,7 @@
     margin: 0 0 12px 0;
     font-size: 16px;
     font-weight: 600;
-    color: #0369a1;
+    color: #111111;
 }
 
 .control-buttons {
@@ -140,12 +140,12 @@
 }
 
 .btn-primary {
-    background: #3b82f6;
+    background: #eb232a;
     color: white;
 }
 
 .btn-primary:hover:not(:disabled) {
-    background: #2563eb;
+    background: #eb232a;
 }
 
 /* Detail List */
@@ -229,7 +229,7 @@
 .process-btn {
     width: 100%;
     padding: 12px;
-    background: #dc2626;
+    background: #eb232a;
     color: white;
     border: none;
     border-radius: 8px;
@@ -240,7 +240,7 @@
 }
 
 .process-btn:hover:not(:disabled) {
-    background: #b91c1c;
+    background: #eb232a;
 }
 
 .process-btn:disabled {
@@ -274,7 +274,7 @@
 
 .decline-btn {
     background: #fef2f2;
-    color: #dc2626;
+    color: #eb232a;
     border-color: #fecaca;
 }
 
@@ -300,7 +300,7 @@
 
 .spinner {
     border: 3px solid #f3f3f3;
-    border-top: 3px solid #3498db;
+    border-top: 3px solid #eb232a;
     border-radius: 50%;
     width: 30px;
     height: 30px;

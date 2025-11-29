@@ -41,7 +41,7 @@ a:hover {
 /* Эффект при наведении (опционально) */
 .avatar-container:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 12px 24px #f63b4b;
 }
 
 body {

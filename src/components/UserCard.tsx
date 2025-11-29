@@ -181,7 +181,7 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
 
             {/* ML Controls Section */}
             <div className="ml-controls">
-                <h4>🤖 ML Система прогнозирования</h4>
+                <h4>ML Система прогнозирования</h4>
                 <div className="control-buttons">
                     <button
                         onClick={handleLoadData}
@@ -267,7 +267,7 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
                     <>
                         <div className="divider"></div>
                         <div className="prediction-section">
-                            <h4>🎯 Результат ML прогноза</h4>
+                            <h4>Результат ML прогноза</h4>
                             <div className="detail-item prediction-result">
                                 <TrendingUp className="detail-icon" />
                                 <span className="label">Прогнозируемый доход</span>
@@ -296,20 +296,20 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
                     className="process-btn"
                     disabled={!prediction}
                 >
-                    {prediction ? '✅ Одобрить заявку' : '⚠️ Сначала выполните предсказание'}
+                    {prediction ? 'Одобрить заявку' : '⚠️ Сначала выполните предсказание'}
                 </button>
                 <div className="action-buttons">
                     <button
                         onClick={handleRequestInfo}
                         className="request-btn"
                     >
-                        📧 Запросить информацию
+                        Запросить информацию
                     </button>
                     <button
                         onClick={handleDecline}
                         className="decline-btn"
                     >
-                        ❌ Отказать
+                        Отказать
                     </button>
                 </div>
             </div>
