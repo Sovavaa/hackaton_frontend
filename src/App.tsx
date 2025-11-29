@@ -18,22 +18,21 @@ function App() {
 
     return (
         <div className="app-container">
-            <div className="app-header">
-                <h1>🏦 Система оценки доходов клиентов</h1>
-                <div className="client-id-selector">
-                    <label htmlFor="clientId">ID клиента (1-50):</label>
-                    <input
-                        id="clientId"
-                        type="text"
-                        placeholder="Введите ID клиента"
-                        value={clientId}
-                        onChange={handleClientIdChange}
-                        className="client-id-input"
-                    />
-                </div>
-            </div>
-
             <div className="main-layout">
+                <div className="app-header">
+                    <h1>🏦 Система оценки доходов клиентов</h1>
+                    <div className="client-id-selector">
+                        <label htmlFor="clientId">ID клиента (1-50):</label>
+                        <input
+                            id="clientId"
+                            type="text"
+                            placeholder="Введите ID клиента"
+                            value={clientId}
+                            onChange={handleClientIdChange}
+                            className="client-id-input"
+                        />
+                    </div>
+                </div>
                 <div className="avatar-wrapper">
                     <PersonAvatar fillPercentage={fillPercentage} />
                 </div>
