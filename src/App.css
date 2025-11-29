@@ -1,4 +1,4 @@
-/* src/App.css */
+
 .app-container {
   padding: 24px;
   background-color: #f9fafb;
@@ -7,15 +7,15 @@
 
 .main-layout {
   display: flex;
-  gap: 28px; /* отступ между аватаром и карточкой */
+  gap: 28px;
   max-width: 1200px;
   margin: 0 auto;
-  align-items: flex-start; /* 🔑 главное: выравнивание по ВЕРХНЕМУ краю */
+  align-items: flex-start;
   flex-wrap: wrap;
 }
 
 .avatar-wrapper {
-  flex: 0 0 320px; /* фиксированная ширина под аватар */
+  flex: 0 0 320px;
 }
 
 .card-wrapper {
@@ -24,7 +24,6 @@
   max-width: 680px;
 }
 
-/* На мобильных — вертикально */
 @media (max-width: 768px) {
   .main-layout {
     flex-direction: column;

@@ -1,5 +1,5 @@
 
-import './PersonAvatar.css'; // Подключаем CSS
+import './PersonAvatar.css';
 
 interface PersonAvatarProps {
     fillPercentage: number;
@@ -12,9 +12,9 @@ export function PersonAvatar({ fillPercentage }: PersonAvatarProps) {
                 'sad';
 
     const getFillColor = (percentage: number): string => {
-        if (percentage >= 70) return '#22c55e'; // green
-        if (percentage >= 40) return '#eab308'; // yellow
-        return '#ef4444'; // red
+        if (percentage >= 70) return '#22c55e';
+        if (percentage >= 40) return '#eab308';
+        return '#ef4444';
     };
 
     const fillColor = getFillColor(fillPercentage);
@@ -22,17 +22,14 @@ export function PersonAvatar({ fillPercentage }: PersonAvatarProps) {
 
     return (
         <div className="avatar-container">
-            {/* Обёртка для масштабирования SVG */}
             <div className="avatar-svg-wrapper">
                 <svg viewBox="0 0 200 230" className="avatar-svg">
                     <defs>
-                        {/* Gradient for fill */}
                         <linearGradient id="fillGradient" x1="0%" y1="100%" x2="0%" y2="0%">
                             <stop offset="0%" stopColor={fillColor} stopOpacity="0.3" />
                             <stop offset="100%" stopColor={fillColor} stopOpacity="0.6" />
                         </linearGradient>
 
-                        {/* Single clip path (no gender) */}
                         <clipPath id="personClip">
                             <circle cx="100" cy="60" r="35" />
                             <ellipse cx="100" cy="140" rx="45" ry="60" />
@@ -41,7 +38,6 @@ export function PersonAvatar({ fillPercentage }: PersonAvatarProps) {
                         </clipPath>
                     </defs>
 
-                    {/* Outline: body, arms, head (head on top) */}
                     <g>
                         <ellipse cx="100" cy="140" rx="45" ry="60" fill="white" stroke="black" strokeWidth="3" />
                         <ellipse cx="60" cy="130" rx="12" ry="40" transform="rotate(20 60 130)"
@@ -51,7 +47,6 @@ export function PersonAvatar({ fillPercentage }: PersonAvatarProps) {
                         <circle cx="100" cy="60" r="35" fill="white" stroke="black" strokeWidth="3" />
                     </g>
 
-                    {/* Fill */}
                     <rect
                         x="0"
                         y={240 - (fillHeight * 2.4)}
@@ -61,7 +56,6 @@ export function PersonAvatar({ fillPercentage }: PersonAvatarProps) {
                         clipPath="url(#personClip)"
                     />
 
-                    {/* Face */}
                     <g>
                         <circle cx="88" cy="55" r="3" fill="black" />
                         <circle cx="112" cy="55" r="3" fill="black" />
@@ -77,7 +71,6 @@ export function PersonAvatar({ fillPercentage }: PersonAvatarProps) {
                         )}
                     </g>
 
-                    {/* Percentage */}
                     <text
                         x="100"
                         y="190"
@@ -94,7 +87,6 @@ export function PersonAvatar({ fillPercentage }: PersonAvatarProps) {
                 </svg>
             </div>
 
-            {/* Вердикт с уменьшенным отступом */}
             <div className="avatar-status">
                 {emotion === 'happy' && (
                     <div className="status-badge status-happy">

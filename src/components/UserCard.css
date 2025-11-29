@@ -1,4 +1,4 @@
-/* === ОСНОВНАЯ КАРТОЧКА === */
+
 .user-card {
     background: #ffffff;
     border: 1px solid #e5e7eb;
@@ -9,7 +9,6 @@
     line-height: 1.5;
 }
 
-/* === ЗАГОЛОВОК КАРТОЧКИ === */
 .card-header {
     display: flex;
     justify-content: space-between;
@@ -31,10 +30,9 @@
     font-weight: bold;
 }
 
-/* === ИНФОРМАЦИЯ О КЛИЕНТЕ === */
 .customer-info {
     padding: 16px 20px;
-    background: #f0fdf4;
+    background: #e5e7eb;
     border-bottom: 1px solid #d1fae5;
 }
 
@@ -63,14 +61,11 @@
     font-weight: 600;
 }
 
-/* === РАЗДЕЛИТЕЛЬ === */
 .divider {
     height: 1px;
     background: #e5e7eb;
-    margin: 16px 0;
 }
 
-/* === СПИСОК ДЕТАЛЕЙ === */
 .detail-list {
     padding: 0 20px;
 }
@@ -108,7 +103,6 @@
     font-weight: 700;
 }
 
-/* === БЛОК ДЕЙСТВИЙ === */
 .action-section {
     padding: 20px;
     text-align: center;
@@ -117,7 +111,7 @@
 .process-btn {
     width: 100%;
     padding: 12px;
-    background: #000;
+    background: #dc2626;
     color: white;
     border: none;
     border-radius: 8px;
@@ -147,12 +141,11 @@
 }
 
 .decline-btn {
-    background: white;
-    color: #dc2626;
-    border-color: #dc2626;
+    background: #e5e7eb;
+    color: #111827;
+    border-color: #d1d5db;
 }
 
-/* === ПРИМЕЧАНИЯ === */
 .notes-section {
     padding: 20px;
     border-top: 1px solid #e5e7eb;
@@ -175,7 +168,6 @@
     line-height: 1.5;
 }
 
-/* Адаптивность */
 @media (max-width: 640px) {
     .user-card {
         border-radius: 0;
@@ -198,4 +190,49 @@
     .action-buttons {
         flex-direction: column;
     }
+}
+
+.info-icon {
+    width: 18px;
+    height: 18px;
+    color: #6b7280;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.detail-icon {
+    width: 18px;
+    height: 18px;
+    color: #6b7280;
+    flex-shrink: 0;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item .label {
+    flex: 1;
+    font-weight: 500;
+    color: #374151;
+    margin: 0;
+}
+
+.detail-item .value {
+    font-weight: 600;
+    color: #111827;
+    margin: 0;
+}
+
+.info-row .icon,
+.detail-item .icon {
+    display: none;
 }
