@@ -241,7 +241,7 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
 
                 <div className="detail-item">
                     <CreditCard className="detail-icon" />
-                    <span className="label">Credit Score</span>
+                    <span className="label">Кредитный рейтинг</span>
                     <span className="value score-high">{user.creditScore}</span>
                 </div>
                 <div className="detail-item">
