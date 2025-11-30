@@ -117,7 +117,6 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
             const result = await apiService.predictIncome(clientId);
             setPrediction(result);
 
-            // Обновляем fillPercentage на основе предсказания
             const newFillPercentage = Math.min(100, Math.max(0,
                 Math.round((result.predicted_income / 100000) * 100)
             ));
@@ -167,9 +166,12 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
                     <User className="info-icon" />
                     <span className="label">ФИО</span>
                     <span className="value">
-            {clientData?.name || user.name}  {/* ⭐ ИСПРАВЛЕННАЯ СТРОКА */}
+            {clientData?.name || user.name}
         </span>
                 </div>
+
+                <div className="divider"></div>
+
                 <div className="info-row">
                     <span className="label">ID клиента:</span>
                     <span className="value">{clientId || user.department}</span>
@@ -179,7 +181,6 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
 
             <div className="divider"></div>
 
-            {/* ML Controls Section */}
             <div className="ml-controls">
                 <h4>ML Система прогнозирования</h4>
                 <div className="control-buttons">
@@ -212,9 +213,7 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
 
             <div className="divider"></div>
 
-            {/* Client Details */}
             <div className="detail-list">
-                {/* Real client data from backend */}
                 {clientData && (
                     <>
                         <div className="detail-item">
@@ -240,7 +239,6 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
                     </>
                 )}
 
-                {/* Static user data */}
                 <div className="detail-item">
                     <CreditCard className="detail-icon" />
                     <span className="label">Credit Score</span>
@@ -262,7 +260,6 @@ export const UserCard: React.FC<UserCardProps> = ({ user, clientId, onFillPercen
                     <span className="value">{user.existingLoans}</span>
                 </div>
 
-                {/* Prediction Results */}
                 {prediction && (
                     <>
                         <div className="divider"></div>

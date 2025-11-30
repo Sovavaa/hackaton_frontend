@@ -22,7 +22,7 @@ function App() {
                 <div className="app-header">
                     <h1>🏦 Система оценки доходов клиентов</h1>
                     <div className="client-id-selector">
-                        <label htmlFor="clientId">ID клиента (1-50):</label>
+                        <label htmlFor="clientId">ID клиента (1-9999):</label>
                         <input
                             id="clientId"
                             type="text"
